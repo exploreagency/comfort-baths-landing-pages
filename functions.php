@@ -138,10 +138,13 @@ add_action( 'widgets_init', 'comfort_baths_lps_widgets_init' );
  * Enqueue scripts and styles.
  */
 function comfort_baths_lps_scripts() {
-	wp_enqueue_style( 'comfort-baths-lps-style', get_stylesheet_uri(), array(), _S_VERSION );
-	wp_style_add_data( 'comfort-baths-lps-style', 'rtl', 'replace' );
+	$script_asset = include_once( get_template_directory_uri() . '/build/main.asset.php' );
 
-	wp_enqueue_script( 'comfort-baths-lps-navigation', get_template_directory_uri() . '/js/navigation.js', array(), _S_VERSION, true );
+	wp_enqueue_script( 'comfort-baths-lps-js', get_template_directory_uri() . '/build/main.js', $script_asset['dependencies'], $script_asset['version'], true );
+
+	wp_enqueue_style( 'comfort-baths-lps-style', get_template_directory_uri() . '/build/style.min.css', array(), _S_VERSION );
+
+	// wp_enqueue_script( 'comfort-baths-lps-navigation', get_template_directory_uri() . '/js/navigation.js', array(), _S_VERSION, true );
 
 	if ( is_singular() && comments_open() && get_option( 'thread_comments' ) ) {
 		wp_enqueue_script( 'comment-reply' );
@@ -176,3 +179,7 @@ if ( defined( 'JETPACK__VERSION' ) ) {
 	require get_template_directory() . '/inc/jetpack.php';
 }
 
+/**
+ * Remove <p> and <br/> from Contact Form 7
+ */
+add_filter('wpcf7_autop_or_not', '__return_false');

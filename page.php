@@ -1362,7 +1362,7 @@ get_header();
 							<div
 								class="
 									[ grid grid-cols-1 gap-6 w-full ]
-									[ lg:grid-cols-3 ]
+									[ lg:col-span-3 lg:grid-cols-3 ]
 								"
 							>
 								<?php

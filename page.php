@@ -1304,6 +1304,8 @@ get_header();
 			-->
 			<?php
 			elseif ( get_row_layout() == 'services_accordion' ) :
+				$heading = get_sub_field( 'section_heading' );
+				$description = get_sub_field( 'section_description' );
 				$image = get_sub_field( 'section_image' );
 				$services_list = get_sub_field( 'services_list' );
 
@@ -1323,96 +1325,130 @@ get_header();
 					>
 						<div
 							class="
-								[ grid grid-cols-1 w-full ]
-								[ md:grid-cols-2 md:gap-4 ]
-								[ lg:gap-8 ]
+								[ flex flex-col justify-center items-center space-y-8 w-full ]
 							"
 						>
-							<div
+							<?php
+							if ( $heading ) :
+							?>
+							<h2
 								class="
-									[ flex flex-col justify-center items-start w-full divide-y-2 divide-gray ]
+									[ text-lg text-secondary font-bold text-center ]
+									[ md:text-xl ]
+									[ xl:text-2xl ]
 								"
 							>
-								<?php
-								foreach ( $services_list as $service ) :
-									$heading = $service['heading'];
-									$content = $service['content'];
+								<?php echo $heading; ?>
+							</h2>
+							<?php
+							endif;
+							?>
+							<?php
+							if ( $description ) :
+							?>
+							<p
+								class="
+									[ text-secondary text-center ]
+								"
+							>
+								<?php echo $description; ?>
+							</p>
+							<?php
+							endif;
+							?>
+							<div
+								class="
+									[ grid grid-cols-1 w-full ]
+									[ md:grid-cols-2 md:gap-4 ]
+									[ lg:gap-8 ]
+								"
+							>
+								<div
+									class="
+										[ flex flex-col justify-center items-start w-full divide-y-2 divide-gray ]
+									"
+								>
+									<?php
+									foreach ( $services_list as $service ) :
+										$heading = $service['heading'];
+										$content = $service['content'];
 
-									$tab++;
-								?>
-									<div
-										x-data="servicesAccordion( <?php echo $tab; ?> )"
-										x-ref="tab"
-										class="
-											[ group w-full ]
-										"
-									>
+										$tab++;
+									?>
 										<div
-											@click="handleClick()"
+											x-data="servicesAccordion( <?php echo $tab; ?> )"
+											x-ref="tab"
 											class="
-												[ flex flex-row justify-start items-center space-x-4 w-full py-6 cursor-pointer transition-all ]
-												[ lg:justify-between lg:space-x-0 ]
-												[ hover:opacity-60 ]
+												[ group w-full ]
 											"
 										>
-											<p
-												class="
-													[ text-base text-secondary font-bold ]
-												"
-											>
-												<?php echo $heading; ?>
-											</p>
 											<div
+												@click="handleClick()"
 												class="
-													[ flex justify-center items-center min-w-8 w-8 min-h-8 h-8 text-lg text-secondary leading-none ]
+													[ flex flex-row justify-start items-center space-x-4 w-full py-6 cursor-pointer transition-all ]
+													[ lg:justify-between lg:space-x-0 ]
+													[ hover:opacity-60 ]
 												"
 											>
-												<span
-													x-ref="tab"
-													:style="handleTabToggle()"
+												<p
 													class="
-														[ block transition-all text-secondary ]
+														[ text-base text-secondary font-bold ]
 													"
 												>
-													<svg xmlns="http://www.w3.org/2000/svg" width="12" height="7" viewBox="0 0 12 7" fill="none">
-														<path d="M1 1L6 6L11 1" stroke="currentColor" stroke-width="1.2"/>
-													</svg>
-												</span>
+													<?php echo $heading; ?>
+												</p>
+												<div
+													class="
+														[ flex justify-center items-center min-w-8 w-8 min-h-8 h-8 text-lg text-secondary leading-none ]
+													"
+												>
+													<span
+														x-ref="tab"
+														:style="handleTabToggle()"
+														class="
+															[ block transition-all text-secondary ]
+														"
+													>
+														<svg xmlns="http://www.w3.org/2000/svg" width="12" height="7" viewBox="0 0 12 7" fill="none">
+															<path d="M1 1L6 6L11 1" stroke="currentColor" stroke-width="1.2"/>
+														</svg>
+													</span>
+												</div>
 											</div>
-										</div>
-										<div
-											x-ref="tab"
-											:style="handleToggle()"
-											class="
-												[ overflow-hidden max-h-0 transition-all ]
-											"
-										>
 											<div
+												x-ref="tab"
+												:style="handleToggle()"
 												class="
-													[ service-content ]
-													[ flex flex-col justify-start items-start space-y-6 w-full py-6 text-secondary ]
+													[ overflow-hidden max-h-0 transition-all ]
 												"
 											>
-												<?php echo $content; ?>
+												<div
+													class="
+														[ service-content ]
+														[ flex flex-col justify-start items-start space-y-6 w-full py-6 text-secondary ]
+													"
+												>
+													<?php echo $content; ?>
+												</div>
 											</div>
 										</div>
-									</div>
-								<?php
-								endforeach;
-								?>
-							</div>
-							<div
-								class="
-									[ flex justify-center items-center w-full ]
-								"
-							>
-								<img
-									src="<?php echo esc_url( $image['url'] ); ?>"
-									alt="<?php echo esc_attr( $image['alt'] ); ?>"
+									<?php
+									endforeach;
+									?>
+								</div>
+								<div
 									class="
-										[ w-full h-auto object-contain ]
+										[ flex justify-center items-center w-full ]
 									"
-								/>
+								>
+									<img
+										src="<?php echo esc_url( $image['url'] ); ?>"
+										alt="<?php echo esc_attr( $image['alt'] ); ?>"
+										class="
+											[ w-full h-auto object-contain ]
+										"
+									/>
+								</div>
 							</div>
 						</div>
 					</div>

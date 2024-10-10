@@ -1387,7 +1387,7 @@ get_header();
 								?>
 									<div
 										class="
-											[ w-full rounded-lg shadow-lg ]
+											[ w-full bg-white rounded-lg shadow-lg ]
 										"
 									>
 										<img

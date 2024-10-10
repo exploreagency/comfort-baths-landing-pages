@@ -187,6 +187,7 @@ get_header();
 
 				$form_id = get_sub_field( 'form_id' );
 				$form_heading = get_sub_field( 'form_heading' );
+				$form_description = get_sub_field( 'form_description' );
 				$form_subheading = get_sub_field( 'form_subheading' );
 				$form_shortcode = get_sub_field( 'form_shortcode' );
 			?>
@@ -403,6 +404,13 @@ get_header();
 										>
 											<?php echo $form_heading; ?>
 										</h2>
+										<p
+											class="
+												[ text-secondary text-center ]
+											"
+										>
+											<?php echo $form_description; ?>
+										</p>
 										<div
 											class="
 												[ flex flex-col justify-center items-center w-full ]
@@ -504,6 +512,13 @@ get_header();
 								>
 									<?php echo $form_heading; ?>
 								</h2>
+								<p
+									class="
+										[ text-secondary text-center ]
+									"
+								>
+									<?php echo $form_description; ?>
+								</p>
 								<div
 									class="
 										[ flex flex-col justify-center items-center w-full ]

@@ -1068,6 +1068,7 @@ get_header();
 							foreach ( $benefits_list as $benefit ) :
 								$icon = $benefit['icon'];
 								$heading = $benefit['heading'];
+								$description = $benefit['description'];
 							?>
 								<div
 									class="
@@ -1094,6 +1095,13 @@ get_header();
 									>
 										<?php echo $heading; ?>
 									</h6>
+									<p
+										class="
+											[ text-secondary text-center ]
+										"
+									>
+										<?php echo $description; ?>
+									</p>
 								</div>
 							<?php
 							endforeach;

@@ -1308,6 +1308,112 @@ get_header();
 				</section>
 
 			<!--
+				Featured Services Grid
+			-->
+			<?php
+			elseif ( get_row_layout() == 'featured_services_grid' ) :
+				$heading = get_sub_field( 'section_heading' );
+				$description = get_sub_field( 'section_description' );
+				$services_list = get_sub_field( 'services_list' );
+			?>
+				<section
+					class="
+						[ w-full bg-gray ]
+					"
+				>
+					<div
+						class="
+							[ container mx-auto px-4 py-16 ]
+							[ lg:py-24 ]
+							[ xl:py-32 ]
+						"
+					>
+						<div
+							class="
+								[ grid grid-cols-1 gap-8 w-full ]
+								[ md:grid-cols-2 ]
+								[ lg:grid-cols-4 ]
+							"
+						>
+							<div
+								class="
+									[ flex flex-col justify-center items-center space-y-8 w-full ]
+									[ md:items-start ]
+								"
+							>
+								<h2
+									class="
+										[ text-lg text-secondary font-bold text-center ]
+										[ md:text-xl md:text-left ]
+										[ xl:text-2xl ]
+									"
+								>
+									<?php echo $heading; ?>
+								</h2>
+								<p
+									class="
+										[ text-secondary text-center ]
+										[ md:text-left ]
+									"
+								>
+									<?php echo $description; ?>
+								</p>
+							</div>
+							<div
+								class="
+									[ grid grid-cols-1 gap-6 w-full ]
+									[ lg:grid-cols-3 ]
+								"
+							>
+								<?php
+								foreach ( $services_list as $service ) :
+									$heading = $service['service_heading'];
+									$description = $service['service_description'];
+									$image = $service['service_image'];
+								?>
+									<div
+										class="
+											[ w-full rounded-lg shadow-lg ]
+										"
+									>
+										<img
+											src="<?php echo esc_url( $image['url'] ); ?>"
+											alt="<?php echo esc_attr( $image['alt'] ); ?>"
+											class="
+												[ w-full h-auto object-cover rounded-t-lg ]
+											"
+										/>
+										<div
+											class="
+												[ flex flex-col justify-start items-start w-full p-4 ]
+											"
+										>
+											<h3
+												class="
+													[ text-md text-secondary font-bold ]
+													[ lg:text-lg ]
+												"
+											>
+												<?php echo $heading; ?>
+											</h3>
+											<p
+												class="
+													[ text-secondary ]
+												"
+											>
+												<?php echo $description; ?>
+											</p>
+										</div>
+									</div>
+								<?php
+								endforeach;
+								?>
+							</div>
+						</div>
+					</div>
+				</section>
+
+			<!--
 				Services Accordion
 			-->
 			<?php

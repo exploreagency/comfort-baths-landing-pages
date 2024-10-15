@@ -41,7 +41,7 @@ $legal_nav = get_field( 'legal', 'options' );
       endif;
       ?>
       class="
-        [ flex flex-row justify-center items-center space-x-4 w-full bg-primary py-4 text-secondary text-center transition-all ]
+        [ flex flex-row justify-center items-center space-x-4 w-full bg-primary py-4 text-white text-center transition-all ]
         [ hover:bg-secondary hover:text-white ]
       "
     >
@@ -55,7 +55,11 @@ $legal_nav = get_field( 'legal', 'options' );
           </g>
         </svg>
       </span>
-      <span>
+      <span
+        class="
+          [ font-bold uppercase ]
+        "
+      >
         <?php echo esc_html( $label ); ?>
       </span>
     </a>

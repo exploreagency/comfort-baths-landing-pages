@@ -199,7 +199,7 @@ $legal_nav = get_field( 'legal', 'options' );
                 ?>
                 aria-label="<?php echo esc_html( $label ); ?>"
                 class="
-                  [ flex justify-center items-center w-16 h-16 rounded-full bg-primary ]
+                  [ flex justify-center items-center w-12 h-12 rounded-full bg-primary transition-all ]
                   [ hover:bg-secondary ]
                 "
               >
@@ -207,7 +207,7 @@ $legal_nav = get_field( 'legal', 'options' );
                   src="<?php echo esc_url( $icon['url'] ); ?>"
                   alt="<?php echo esc_attr( $icon['alt'] ); ?>"
                   class="
-                    [ max-w-10 w-full max-h-10 object-contain ]
+                    [ max-w-6 w-full max-h-6 object-contain ]
                   "
                 />
               </a>

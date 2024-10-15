@@ -39,7 +39,8 @@ get_header();
 					src="<?php echo esc_url( $header_logo['url'] ); ?>"
 					alt="<?php echo esc_attr( $header_logo['alt'] ); ?>"
 					class="
-						[ max-w-40 w-full h-auto object-contain ]
+						[ max-w-24 w-full h-auto object-contain ]
+						[ lg:max-w-32 ]
 					"
 				/>
 				<div
@@ -721,6 +722,35 @@ get_header();
 							>
 							</div>
 						</div>
+					</div>
+				</section>
+			
+			<!--
+				Article
+			-->
+			<?php
+			elseif ( get_row_layout() == 'article' ) :
+				$content = get_sub_field( 'section_article' );
+			?>
+				<section
+					class="
+						[ w-full my-16 ]
+						[ lg:my-24 ]
+						[ xl:my-32 ]
+					"
+				>
+					<div
+						class="
+							[ container mx-auto px-4 ]
+						"
+					>
+						<article
+							class="
+								[ flex flex-col justify-start items-start space-y-6 w-full text-black ]
+							"
+						>
+							<?php echo $content; ?>
+						</article>
 					</div>
 				</section>
 
@@ -1854,7 +1884,8 @@ get_header();
 						src="<?php echo esc_url( $footer_logo['url'] ); ?>"
 						alt="<?php echo esc_attr( $footer_logo['alt'] ); ?>"
 						class="
-							[ max-w-48 w-full h-auto object-contain ]
+							[ max-w-24 w-full h-auto object-contain ]
+							[ lg:max-w-32 ]
 						"
 					/>
 				</div>

@@ -10,7 +10,7 @@
  */
 
 $footer_logo = get_field( 'footer_logo', 'options' );
-$google_score = get_field( 'google_score', 'options' );
+$google_score = get_field( 'google_rating', 'options' );
 $google_reviews_amount = get_field( 'google_reviews_amount', 'options' );
 $copyright = get_field( 'copyright', 'options' );
 

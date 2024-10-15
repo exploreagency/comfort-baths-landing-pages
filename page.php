@@ -42,7 +42,7 @@ get_header();
 			endif;
 			?>
 			class="
-				[ flex flex-row justify-center items-center w-full bg-secondary py-4 text-primary text-center transition-all ]
+				[ flex flex-row justify-center items-center w-full bg-primary py-4 text-secondary text-center transition-all ]
 				[ hover:bg-primary hover:text-white ]
 			"
 		>
@@ -59,7 +59,7 @@ get_header();
 		?>
 		<div
 			class="
-				[ flex flex-row justify-center items-center w-full bg-secondary py-4 text-primary text-center ]
+				[ flex flex-row justify-center items-center w-full bg-primary py-4 text-secondary text-center ]
 			"
 		>
 			<span

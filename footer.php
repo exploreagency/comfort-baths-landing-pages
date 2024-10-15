@@ -10,6 +10,7 @@
  */
 
 $footer_logo = get_field( 'footer_logo', 'options' );
+$footer_schedule_link = get_field( 'footer_schedule_link' );
 $google_score = get_field( 'google_rating', 'options' );
 $google_reviews_amount = get_field( 'google_reviews_amount', 'options' );
 $copyright = get_field( 'copyright', 'options' );
@@ -17,6 +18,51 @@ $copyright = get_field( 'copyright', 'options' );
 $socials_nav = get_field( 'socials', 'options' );
 $legal_nav = get_field( 'legal', 'options' );
 ?>
+
+  <?php
+  if ( $footer_schedule_link ) :
+    $url = $footer_schedule_link['url'];
+    $label = $footer_schedule_link['title'];
+    $target = $footer_schedule_link['target'] ? $footer_schedule_link['target'] : '_self';
+  ?>
+  <div
+    class="
+      [ sticky bottom-0 w-full z-40 ]
+    "
+  >
+    <a
+      href="<?php echo esc_url( $url ); ?>"
+      target="<?php echo esc_attr( $target ); ?>"
+      <?php
+      if ( esc_attr( $target ) == '_blank' ) :
+      ?>
+      rel="noopener noreferrer"
+      <?php
+      endif;
+      ?>
+      class="
+        [ flex flex-row justify-center items-center space-x-4 w-full bg-primary py-4 text-secondary text-center transition-all ]
+        [ hover:bg-secondary hover:text-white ]
+      "
+    >
+      <span>
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+          <mask id="mask0_3468_3185" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+            <rect width="24" height="24" fill="#D9D9D9"/>
+          </mask>
+          <g mask="url(#mask0_3468_3185)">
+            <path d="M2 20V4H22V20H2ZM12 13L4 8V18H20V8L12 13ZM12 11L20 6H4L12 11ZM4 8V6V18V8Z" fill="currentColor"/>
+          </g>
+        </svg>
+      </span>
+      <span>
+        <?php echo esc_html( $label ); ?>
+      </span>
+    </a>
+  </div>
+  <?php
+  endif;
+  ?>
 
 	<footer
 		class="

@@ -90,7 +90,7 @@ $legal_nav = get_field( 'legal', 'options' );
 			>
 				<div
 					class="
-						[ flex flex-col justify-center items-center space-y-4 w-full ]
+						[ flex flex-col justify-start items-center space-y-4 w-full ]
             [ sm:items-start ]
 					"
 				>
@@ -105,7 +105,7 @@ $legal_nav = get_field( 'legal', 'options' );
 				</div>
 				<div
 					class="
-						[ flex flex-col justify-center items-center space-y-4 w-full ]
+						[ flex flex-col justify-start items-center space-y-4 w-full ]
             [ md:items-start ]
 					"
 				>
@@ -113,7 +113,7 @@ $legal_nav = get_field( 'legal', 'options' );
 				</div>
 				<div
 					class="
-						[ flex flex-col justify-center items-center space-y-4 w-full ]
+						[ flex flex-col justify-start items-center space-y-4 w-full ]
             [ md:items-start ]
 					"
 				>
@@ -173,7 +173,7 @@ $legal_nav = get_field( 'legal', 'options' );
 				</div>
 				<div
 					class="
-						[ flex flex-col justify-center items-center space-y-4 w-full ]
+						[ flex flex-col justify-start items-center space-y-4 w-full ]
             [ sm:items-start ]
 					"
 				>

@@ -29,7 +29,6 @@ get_header();
 		<?php
 		if ( $announcement_link ) :
 			$url = $announcement_link['url'];
-			$label = $announcement_link['title'];
 			$target = $announcement_link['target'] ? $announcement_link['target'] : '_self';
 		?>
 		<a
@@ -52,7 +51,7 @@ get_header();
 					[ container mx-auto px-4 ]
 				"
 			>
-				<?php echo esc_html( $label ); ?>
+				<?php echo $announcement; ?>
 			</span>
 		</a>
 		<?php
@@ -68,7 +67,7 @@ get_header();
 					[ container mx-auto px-4 ]
 				"
 			>
-				<?php echo esc_html( $label ); ?>
+				<?php echo $announcement; ?>
 			</span>
 		</div>
 		<?php

@@ -129,6 +129,44 @@ html {
     font-style: italic;
   }
 
+  article {
+    h1 {
+      @apply text-xl md:text-2xl xl:text-4xl text-secondary font-bold;
+    }
+
+    h2 {
+      @apply text-lg md:text-xl xl:text-2xl text-secondary font-bold;
+    }
+
+    h3 {
+      @apply text-md md:text-lg xl:text-xl text-secondary font-bold;
+    }
+
+    h4 {
+      @apply text-base md:text-md xl:text-lg text-secondary font-bold;
+    }
+
+    h5 {
+      @apply text-base xl:text-md text-secondary font-bold;
+    }
+
+    h6 {
+      @apply text-base text-secondary font-bold;
+    }
+
+    ol {
+      @apply flex flex-col justify-start items-start space-y-1 list-decimal list-inside;
+    }
+
+    ul {
+      @apply flex flex-col justify-start items-start space-y-1 list-disc list-inside;
+    }
+
+    a {
+      @apply text-primary underline transition-all hover:text-secondary;
+    }
+  }
+
   .service-content {
     h1 {
       @apply text-xl md:text-2xl xl:text-4xl text-secondary font-bold;

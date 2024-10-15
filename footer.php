@@ -90,7 +90,8 @@ $legal_nav = get_field( 'legal', 'options' );
 			>
 				<div
 					class="
-						[ flex flex-col justify-start items-start space-y-4 w-full ]
+						[ flex flex-col justify-center items-center space-y-4 w-full ]
+            [ sm:items-start ]
 					"
 				>
 					<img
@@ -104,14 +105,16 @@ $legal_nav = get_field( 'legal', 'options' );
 				</div>
 				<div
 					class="
-						[ flex flex-col justify-start items-start space-y-4 w-full ]
+						[ flex flex-col justify-center items-center space-y-4 w-full ]
+            [ md:items-start ]
 					"
 				>
 					
 				</div>
 				<div
 					class="
-						[ flex flex-col justify-center items-start space-y-4 w-full ]
+						[ flex flex-col justify-center items-center space-y-4 w-full ]
+            [ md:items-start ]
 					"
 				>
 					<svg width="137" height="22" viewBox="0 0 137 22" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -148,7 +151,8 @@ $legal_nav = get_field( 'legal', 'options' );
 					</svg>
 					<div
 						class="
-							[ flex flex-col justify-start items-start space-y w-full ]
+							[ flex flex-col justify-start items-center space-y w-full ]
+              [ sm:items-start ]
 						"
 					>
 						<p
@@ -169,13 +173,14 @@ $legal_nav = get_field( 'legal', 'options' );
 				</div>
 				<div
 					class="
-						[ flex flex-col justify-start items-start space-y-4 w-full ]
+						[ flex flex-col justify-center items-center space-y-4 w-full ]
+            [ sm:items-start ]
 					"
 				>
 					<div
             class="
               [ flex flex-row justify-center items-center space-x-4 w-full ]
-              [ md:justify-start ]
+              [ sm:justify-start ]
             "
           >
             <?php
@@ -218,7 +223,7 @@ $legal_nav = get_field( 'legal', 'options' );
           <div
             class="
               [ flex flex-row justify-center items-center space-x-4 w-full ]
-              [ md:justify-start ]
+              [ sm:justify-start ]
             "
           >
             <?php
@@ -252,7 +257,8 @@ $legal_nav = get_field( 'legal', 'options' );
           </div>
           <p
             class="
-              [ text-sm text-secondary ]
+              [ text-sm text-secondary text-center ]
+              [ sm:text-left ]
             "
           >
             <?php echo $copyright; ?>

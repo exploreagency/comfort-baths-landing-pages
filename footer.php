@@ -172,7 +172,91 @@ $legal_nav = get_field( 'legal', 'options' );
 						[ flex flex-col justify-start items-start space-y-4 w-full ]
 					"
 				>
-					
+					<div
+            class="
+              [ flex flex-row justify-center items-center space-x-4 w-full ]
+              [ md:justify-start ]
+            "
+          >
+            <?php
+            foreach ( $socials_nav as $social ) :
+              $icon = $social['social_icon'];
+              $link = $social['social_link'];
+
+              $url = $link['url'];
+              $label = $link['title'];
+              $target = $link['target'] ? $link['target'] : '_self';
+            ?>
+              <a
+                href="<?php echo esc_url( $url ); ?>"
+                target="<?php echo esc_attr( $target ); ?>"
+                <?php
+                if ( esc_attr( $target ) == '_blank' ) :
+                ?>
+                rel="noopener noreferrer"
+                <?php
+                endif;
+                ?>
+                aria-label="<?php echo esc_html( $label ); ?>"
+                class="
+                  [ flex justify-center items-center w-16 h-16 rounded-full bg-primary ]
+                  [ hover:bg-secondary ]
+                "
+              >
+                <img
+                  src="<?php echo esc_url( $icon['url'] ); ?>"
+                  alt="<?php echo esc_attr( $icon['alt'] ); ?>"
+                  class="
+                    [ max-w-10 w-full max-h-10 object-contain ]
+                  "
+                />
+              </a>
+            <?php
+            endforeach;
+            ?>
+          </div>
+          <div
+            class="
+              [ flex flex-row justify-center items-center space-x-4 w-full ]
+              [ md:justify-start ]
+            "
+          >
+            <?php
+            foreach ( $legal_nav as $legal ) :
+              $link = $legal['legal_link'];
+
+              $url = $link['url'];
+              $label = $link['title'];
+              $target = $link['target'] ? $link['target'] : '_self';
+            ?>
+              <a
+                href="<?php echo esc_url( $url ); ?>"
+                target="<?php echo esc_attr( $target ); ?>"
+                <?php
+                if ( esc_attr( $target ) == '_blank' ) :
+                ?>
+                rel="noopener noreferrer"
+                <?php
+                endif;
+                ?>
+                class="
+                  [ text-sm text-secondary transition-all ]
+                  [ hover:text-primary ]
+                "
+              >
+                <?php echo esc_html( $label ); ?>
+              </a>
+            <?php
+            endforeach;
+            ?>
+          </div>
+          <p
+            class="
+              [ text-sm text-secondary ]
+            "
+          >
+            <?php echo $copyright; ?>
+          </p>
 				</div>
 			</div>
 		</div>

@@ -9,7 +9,124 @@
  * @package comfort-baths-lps
  */
 
+$footer_logo = get_field( 'footer_logo', 'options' );
+$google_score = get_field( 'google_score', 'options' );
+$google_reviews_amount = get_field( 'google_reviews_amount', 'options' );
+$copyright = get_field( 'copyright', 'options' );
+
+$socials_nav = get_field( 'socials', 'options' );
+$legal_nav = get_field( 'legal', 'options' );
 ?>
+
+	<footer
+		class="
+			[ w-full my-16 ]
+			[ lg:my-24 ]
+			[ xl:my-32 ]
+		"
+	>
+		<div
+			class="
+				[ container mx-auto px-4 ]
+			"
+		>
+			<div
+				class="
+					[ grid grid-cols-1 gap-6 w-full ]
+					[ sm:grid-cols-2 ]
+					[ lg:grid-cols-4 lg:gap-10 ]
+					[ xl:gap-20 ]
+				"
+			>
+				<div
+					class="
+						[ flex flex-col justify-start items-start space-y-4 w-full ]
+					"
+				>
+					<img
+						src="<?php echo esc_url( $footer_logo['url'] ); ?>"
+						alt="<?php echo esc_attr( $footer_logo['alt'] ); ?>"
+						class="
+							[ max-w-24 w-full h-auto object-contain ]
+							[ lg:max-w-32 ]
+						"
+					/>
+				</div>
+				<div
+					class="
+						[ flex flex-col justify-start items-start space-y-4 w-full ]
+					"
+				>
+					
+				</div>
+				<div
+					class="
+						[ flex flex-col justify-center items-start space-y-4 w-full ]
+					"
+				>
+					<svg width="137" height="22" viewBox="0 0 137 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+						<mask id="mask0_3305_294" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="23" height="22">
+							<rect x="0.791016" width="21.4737" height="21.4737" fill="#FFC221"/>
+						</mask>
+						<g mask="url(#mask0_3305_294)">
+							<path d="M6.00245 18.7891L7.45639 12.5035L2.58008 8.2759L9.02218 7.71669L11.5274 1.78906L14.0327 7.71669L20.4748 8.2759L15.5985 12.5035L17.0524 18.7891L11.5274 15.4562L6.00245 18.7891Z" fill="#FFC221"/>
+						</g>
+						<mask id="mask1_3305_294" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="29" y="0" width="22" height="22">
+							<rect x="29.4229" width="21.4737" height="21.4737" fill="#FFC221"/>
+						</mask>
+						<g mask="url(#mask1_3305_294)">
+							<path d="M34.6343 18.7891L36.0882 12.5035L31.2119 8.2759L37.654 7.71669L40.1593 1.78906L42.6645 7.71669L49.1067 8.2759L44.2303 12.5035L45.6843 18.7891L40.1593 15.4562L34.6343 18.7891Z" fill="#FFC221"/>
+						</g>
+						<mask id="mask2_3305_294" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="58" y="0" width="22" height="22">
+							<rect x="58.0537" width="21.4737" height="21.4737" fill="#FFC221"/>
+						</mask>
+						<g mask="url(#mask2_3305_294)">
+							<path d="M63.2651 18.7891L64.7191 12.5035L59.8428 8.2759L66.2849 7.71669L68.7901 1.78906L71.2954 7.71669L77.7375 8.2759L72.8612 12.5035L74.3151 18.7891L68.7901 15.4562L63.2651 18.7891Z" fill="#FFC221"/>
+						</g>
+						<mask id="mask3_3305_294" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="86" y="0" width="23" height="22">
+							<rect x="86.6855" width="21.4737" height="21.4737" fill="#FFC221"/>
+						</mask>
+						<g mask="url(#mask3_3305_294)">
+							<path d="M91.897 18.7891L93.3509 12.5035L88.4746 8.2759L94.9167 7.71669L97.422 1.78906L99.9272 7.71669L106.369 8.2759L101.493 12.5035L102.947 18.7891L97.422 15.4562L91.897 18.7891Z" fill="#FFC221"/>
+						</g>
+						<mask id="mask4_3305_294" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="115" y="0" width="22" height="22">
+							<rect x="115.317" width="21.4737" height="21.4737" fill="#FFC221"/>
+						</mask>
+						<g mask="url(#mask4_3305_294)">
+							<path d="M120.529 18.7891L121.983 12.5035L117.106 8.2759L123.549 7.71669L126.054 1.78906L128.559 7.71669L135.001 8.2759L130.125 12.5035L131.579 18.7891L126.054 15.4562L120.529 18.7891Z" fill="#FFC221"/>
+						</g>
+					</svg>
+					<div
+						class="
+							[ flex flex-col justify-start items-start space-y w-full ]
+						"
+					>
+						<p
+							class="
+								[ text-secondary font-bold ]
+							"
+						>
+							<?php echo $google_score; ?>
+						</p>
+						<p
+							class="
+								[ text-secondary ]
+							"
+						>
+							<?php echo $google_reviews_amount; ?>
+						</p>
+					</div>
+				</div>
+				<div
+					class="
+						[ flex flex-col justify-start items-start space-y-4 w-full ]
+					"
+				>
+					
+				</div>
+			</div>
+		</div>
+	</footer>
 
 <?php wp_footer(); ?>
 

@@ -730,7 +730,7 @@ get_header();
 			-->
 			<?php
 			elseif ( get_row_layout() == 'article' ) :
-				$content = get_sub_field( 'section_article' );
+				$content = get_sub_field( 'section_content' );
 			?>
 				<section
 					class="

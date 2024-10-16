@@ -107,14 +107,13 @@ $legal_nav = get_field( 'legal', 'options' );
 				<div
 					class="
 						[ flex flex-col justify-start items-center space-y-4 w-full ]
-            [ md:items-start ]
+            [ sm:items-start ]
 					"
 				>
           <div
             class="
               [ wysiwyg-content ]
-              [ flex flex-col justify-start items-start space-y-6 w-full text-secondary text-center ]
-              [ sm:text-left ]
+              [ flex flex-col justify-start items-start space-y-6 w-full text-secondary ]
             "
           >
             <?php echo $headquarters_details; ?>
@@ -123,7 +122,7 @@ $legal_nav = get_field( 'legal', 'options' );
 				<div
 					class="
 						[ flex flex-col justify-start items-center space-y-4 w-full ]
-            [ md:items-start ]
+            [ sm:items-start ]
 					"
 				>
 					<svg width="137" height="22" viewBox="0 0 137 22" fill="none" xmlns="http://www.w3.org/2000/svg">

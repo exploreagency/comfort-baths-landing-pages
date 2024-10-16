@@ -113,7 +113,8 @@ $legal_nav = get_field( 'legal', 'options' );
           <div
             class="
               [ wysiwyg-content ]
-              [ flex flex-col justify-start items-start space-y-6 w-full text-secondary ]
+              [ flex flex-col justify-start items-center space-y-6 w-full text-secondary ]
+              [ sm:items-start ]
             "
           >
             <?php echo $headquarters_details; ?>

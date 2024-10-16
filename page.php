@@ -1418,6 +1418,77 @@ get_header();
 				</section>
 
 			<!--
+				Awards Ticker
+			-->
+			<?php
+			elseif ( get_row_layout() == 'awards_ticker' ) :
+				$awards_list = get_sub_field( 'awards_list' );
+			?>
+				<section
+					class="
+						[ w-full my-16 ]
+						[ lg:my-24 ]
+						[ xl:my-32 ]
+					"
+				>
+					<div
+						class="
+							[ container mx-auto px-4 ]
+						"
+					>
+						<div
+							class="
+								[ relative flex overflow-x-hidden gap-16 max-w-full ]
+							"
+						>
+							<span
+								class="
+									[ animate-marquee ]
+									[ shrink-0 flex justify-around gap-16 min-w-full ]
+								"
+							>
+								<?php
+								foreach ( $awards_list as $award ) :
+									$image = $award['award'];
+								?>
+									<img
+										src="<?php echo esc_url( $image['url'] ); ?>"
+										alt="<?php echo esc_attr( $image['alt'] ); ?>"
+										class="
+											[ inline-block max-w-24 w-full max-h-24 h-full object-contain ]
+										"
+									/>
+								<?php
+								endforeach;
+								?>
+							</span>
+							<span
+								aria-hidden="true"
+								class="
+									[ animate-marquee ]
+									[ shrink-0 flex justify-around gap-16 min-w-full ]
+								"
+							>
+								<?php
+								foreach ( $awards_list as $award ) :
+									$image = $award['award'];
+								?>
+									<img
+										src="<?php echo esc_url( $image['url'] ); ?>"
+										alt="<?php echo esc_attr( $image['alt'] ); ?>"
+										class="
+											[ inline-block max-w-24 w-full max-h-24 h-full object-contain ]
+										"
+									/>
+								<?php
+								endforeach;
+								?>
+							</span>
+						</div>
+					</div>
+				</section>
+
+			<!--
 				Featured Services Grid
 			-->
 			<?php

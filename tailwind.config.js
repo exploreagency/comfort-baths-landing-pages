@@ -6,6 +6,7 @@ module.exports = {
   theme: {
     extend: {
       animation: {
+        'marquee': 'marquee 60s linear infinite',
       },
       colors: {
         'primary': '#66A8DC',
@@ -17,6 +18,14 @@ module.exports = {
         '0': '0 0 100%',
       },
       keyframes: {
+        marquee: {
+          '0%': {
+            transform: 'translateX( 0 )',
+          },
+          '100%': {
+            transform: 'translateX( calc( -100% - 72px ) )',
+          },
+        },
       },
     },
     fontFamily: {

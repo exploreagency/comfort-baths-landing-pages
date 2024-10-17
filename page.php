@@ -270,7 +270,8 @@ get_header();
 					>
 						<div
 							class="
-								[ absolute top-0 left-0 w-full h-full overflow-hidden z-0 ]
+								[ absolute top-0 left-0 w-full max-h-[620px] h-full overflow-hidden z-0 ]
+								[ md:max-h-full ]
 							"
 						>
 							<picture
@@ -449,7 +450,7 @@ get_header();
 								<?php
 								if ( $form_heading ) :
 								?>
-								<!--<div
+								<div
 									class="
 										[ relative w-full ]
 										[ lg:col-span-2 ]
@@ -535,7 +536,10 @@ get_header();
 										endif;
 										?>
 									</div>
-								</div>-->
+								</div>
+								<?php
+								else :
+								?>
 								<div
 									class="
 										[ hidden relative w-full ]
@@ -550,7 +554,7 @@ get_header();
 							</div>
 						</div>
 					</div>
-					<div
+					<!--<div
 						class="
 							[ static w-full my-4 px-4 ]
 							[ md:absolute md:top-24 md:left-1/2 md:w-1/2 md:my-0 md:z-30 ]
@@ -637,7 +641,7 @@ get_header();
 							endif;
 							?>
 						</div>
-					</div>
+					</div>-->
 				</section>
 
 			<!--

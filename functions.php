@@ -141,8 +141,12 @@ function comfort_baths_lps_scripts() {
 	$script_asset = include_once( get_template_directory_uri() . '/build/main.asset.php' );
 
 	wp_enqueue_script( 'comfort-baths-lps-js', get_template_directory_uri() . '/build/main.js', $script_asset['dependencies'], $script_asset['version'], true );
+	wp_enqueue_script( 'jquery-ui-datepicker' );
+
+	wp_register_style( 'jquery-ui', get_template_directory_uri() . '/src/css/jquery-datepicker.css' );
 
 	wp_enqueue_style( 'comfort-baths-lps-style', get_template_directory_uri() . '/build/style.min.css', array(), _S_VERSION );
+	wp_enqueue_style( 'jquery-ui' );
 
 	// wp_enqueue_script( 'comfort-baths-lps-navigation', get_template_directory_uri() . '/js/navigation.js', array(), _S_VERSION, true );
 

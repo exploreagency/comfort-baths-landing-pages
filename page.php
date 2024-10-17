@@ -552,8 +552,10 @@ get_header();
 					</div>
 					<div
 						class="
-							[ static w-full my-4 px-4 ]
-							[ md:absolute md:top-24 md:left-1/2 md:w-1/2 ]
+							[ static w-full my-4 px-4 bg-white ]
+							[ md:absolute md:top-24 md:left-1/2 md:w-1/2 md:my-0 md:z-30 ]
+							[ lg:top-30 lg:left-3/5 lg:w-2/5 ]
+							[ xl:top-36 ]
 						"
 					>
 						<div

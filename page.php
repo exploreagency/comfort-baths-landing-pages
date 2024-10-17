@@ -259,7 +259,7 @@ get_header();
 			?>
 				<section
 					class="
-						[ w-full ]
+						[ relative w-full ]
 					"
 				>
 					<div
@@ -449,7 +449,7 @@ get_header();
 								<?php
 								if ( $form_heading ) :
 								?>
-								<div
+								<!--<div
 									class="
 										[ relative w-full ]
 										[ lg:col-span-2 ]
@@ -546,105 +546,99 @@ get_header();
 										[ lg:col-span-2 ]
 									"
 								>
-								</div>
+								</div>-->
 								<?php
 								endif;
 								?>
 							</div>
 						</div>
 					</div>
-					<!--<div
+					<div
 						class="
-							[ my-4 ]
-							[ md:hidden ]
+							[ static w-full my-4 px-4 ]
+							[ md:absolute md:top-24 md:left-1/2 md:w-1/2 ]
 						"
 					>
 						<div
+							id="<?php echo $form_id; ?>"
 							class="
-								[ container mx-auto px-4 ]
+								[ flex flex-col justify-start items-center space-y-4 w-full rounded-lg px-4 py-8 shadow-lg ]
 							"
 						>
-							<div
-								id="<?php echo $form_id; ?>"
+							<h2
 								class="
-									[ flex flex-col justify-start items-center space-y-4 w-full rounded-lg px-4 py-8 shadow-lg ]
+									[ text-lg text-secondary text-center font-semibold ]
 								"
 							>
-								<h2
-									class="
-										[ text-lg text-secondary text-center font-semibold ]
-									"
-								>
-									<?php echo $form_heading; ?>
-								</h2>
+								<?php echo $form_heading; ?>
+							</h2>
+							<p
+								class="
+									[ text-secondary text-center ]
+								"
+							>
+								<?php echo $form_description; ?>
+							</p>
+							<div
+								class="
+									[ flex flex-col justify-center items-center w-full ]
+								"
+							>
+								<svg width="137" height="22" viewBox="0 0 137 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+									<mask id="mask0_3305_294" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="23" height="22">
+										<rect x="0.791016" width="21.4737" height="21.4737" fill="#FFC221"/>
+									</mask>
+									<g mask="url(#mask0_3305_294)">
+										<path d="M6.00245 18.7891L7.45639 12.5035L2.58008 8.2759L9.02218 7.71669L11.5274 1.78906L14.0327 7.71669L20.4748 8.2759L15.5985 12.5035L17.0524 18.7891L11.5274 15.4562L6.00245 18.7891Z" fill="#FFC221"/>
+									</g>
+									<mask id="mask1_3305_294" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="29" y="0" width="22" height="22">
+										<rect x="29.4229" width="21.4737" height="21.4737" fill="#FFC221"/>
+									</mask>
+									<g mask="url(#mask1_3305_294)">
+										<path d="M34.6343 18.7891L36.0882 12.5035L31.2119 8.2759L37.654 7.71669L40.1593 1.78906L42.6645 7.71669L49.1067 8.2759L44.2303 12.5035L45.6843 18.7891L40.1593 15.4562L34.6343 18.7891Z" fill="#FFC221"/>
+									</g>
+									<mask id="mask2_3305_294" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="58" y="0" width="22" height="22">
+										<rect x="58.0537" width="21.4737" height="21.4737" fill="#FFC221"/>
+									</mask>
+									<g mask="url(#mask2_3305_294)">
+										<path d="M63.2651 18.7891L64.7191 12.5035L59.8428 8.2759L66.2849 7.71669L68.7901 1.78906L71.2954 7.71669L77.7375 8.2759L72.8612 12.5035L74.3151 18.7891L68.7901 15.4562L63.2651 18.7891Z" fill="#FFC221"/>
+									</g>
+									<mask id="mask3_3305_294" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="86" y="0" width="23" height="22">
+										<rect x="86.6855" width="21.4737" height="21.4737" fill="#FFC221"/>
+									</mask>
+									<g mask="url(#mask3_3305_294)">
+										<path d="M91.897 18.7891L93.3509 12.5035L88.4746 8.2759L94.9167 7.71669L97.422 1.78906L99.9272 7.71669L106.369 8.2759L101.493 12.5035L102.947 18.7891L97.422 15.4562L91.897 18.7891Z" fill="#FFC221"/>
+									</g>
+									<mask id="mask4_3305_294" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="115" y="0" width="22" height="22">
+										<rect x="115.317" width="21.4737" height="21.4737" fill="#FFC221"/>
+									</mask>
+									<g mask="url(#mask4_3305_294)">
+										<path d="M120.529 18.7891L121.983 12.5035L117.106 8.2759L123.549 7.71669L126.054 1.78906L128.559 7.71669L135.001 8.2759L130.125 12.5035L131.579 18.7891L126.054 15.4562L120.529 18.7891Z" fill="#FFC221"/>
+									</g>
+								</svg>
 								<p
 									class="
 										[ text-secondary text-center ]
 									"
 								>
-									<?php echo $form_description; ?>
+									<?php echo $form_subheading; ?>
 								</p>
+							</div>
+							<?php
+							if ( $form_shortcode ) :
+							?>
 								<div
 									class="
-										[ flex flex-col justify-center items-center w-full ]
+										[ w-full ]
 									"
 								>
-									<svg width="137" height="22" viewBox="0 0 137 22" fill="none" xmlns="http://www.w3.org/2000/svg">
-										<mask id="mask0_3305_294" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="23" height="22">
-											<rect x="0.791016" width="21.4737" height="21.4737" fill="#FFC221"/>
-										</mask>
-										<g mask="url(#mask0_3305_294)">
-											<path d="M6.00245 18.7891L7.45639 12.5035L2.58008 8.2759L9.02218 7.71669L11.5274 1.78906L14.0327 7.71669L20.4748 8.2759L15.5985 12.5035L17.0524 18.7891L11.5274 15.4562L6.00245 18.7891Z" fill="#FFC221"/>
-										</g>
-										<mask id="mask1_3305_294" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="29" y="0" width="22" height="22">
-											<rect x="29.4229" width="21.4737" height="21.4737" fill="#FFC221"/>
-										</mask>
-										<g mask="url(#mask1_3305_294)">
-											<path d="M34.6343 18.7891L36.0882 12.5035L31.2119 8.2759L37.654 7.71669L40.1593 1.78906L42.6645 7.71669L49.1067 8.2759L44.2303 12.5035L45.6843 18.7891L40.1593 15.4562L34.6343 18.7891Z" fill="#FFC221"/>
-										</g>
-										<mask id="mask2_3305_294" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="58" y="0" width="22" height="22">
-											<rect x="58.0537" width="21.4737" height="21.4737" fill="#FFC221"/>
-										</mask>
-										<g mask="url(#mask2_3305_294)">
-											<path d="M63.2651 18.7891L64.7191 12.5035L59.8428 8.2759L66.2849 7.71669L68.7901 1.78906L71.2954 7.71669L77.7375 8.2759L72.8612 12.5035L74.3151 18.7891L68.7901 15.4562L63.2651 18.7891Z" fill="#FFC221"/>
-										</g>
-										<mask id="mask3_3305_294" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="86" y="0" width="23" height="22">
-											<rect x="86.6855" width="21.4737" height="21.4737" fill="#FFC221"/>
-										</mask>
-										<g mask="url(#mask3_3305_294)">
-											<path d="M91.897 18.7891L93.3509 12.5035L88.4746 8.2759L94.9167 7.71669L97.422 1.78906L99.9272 7.71669L106.369 8.2759L101.493 12.5035L102.947 18.7891L97.422 15.4562L91.897 18.7891Z" fill="#FFC221"/>
-										</g>
-										<mask id="mask4_3305_294" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="115" y="0" width="22" height="22">
-											<rect x="115.317" width="21.4737" height="21.4737" fill="#FFC221"/>
-										</mask>
-										<g mask="url(#mask4_3305_294)">
-											<path d="M120.529 18.7891L121.983 12.5035L117.106 8.2759L123.549 7.71669L126.054 1.78906L128.559 7.71669L135.001 8.2759L130.125 12.5035L131.579 18.7891L126.054 15.4562L120.529 18.7891Z" fill="#FFC221"/>
-										</g>
-									</svg>
-									<p
-										class="
-											[ text-secondary text-center ]
-										"
-									>
-										<?php echo $form_subheading; ?>
-									</p>
+									<?php echo do_shortcode( $form_shortcode ); ?>
 								</div>
-								<?php
-								if ( $form_shortcode ) :
-								?>
-									<div
-										class="
-											[ w-full ]
-										"
-									>
-										<?php echo do_shortcode( $form_shortcode ); ?>
-									</div>
-								<?php
-								endif;
-								?>
-							</div>
+							<?php
+							endif;
+							?>
 						</div>
-					</div>-->
+					</div>
 				</section>
 
 			<!--

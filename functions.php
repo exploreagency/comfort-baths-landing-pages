@@ -142,6 +142,7 @@ function comfort_baths_lps_scripts() {
 
 	wp_enqueue_script( 'comfort-baths-lps-js', get_template_directory_uri() . '/build/main.js', $script_asset['dependencies'], $script_asset['version'], true );
 	wp_enqueue_script( 'jquery-ui-datepicker' );
+	wp_enqueue_script( 'jquery-ui-datepicker-mobile' );
 
 	wp_register_style( 'jquery-ui', get_template_directory_uri() . '/src/css/jquery-datepicker.css' );
 

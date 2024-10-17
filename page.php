@@ -264,8 +264,7 @@ get_header();
 				>
 					<div
 						class="
-							[ relative w-full bg-primary pb-32 ]
-							[ md:pb-0 ]
+							[ relative w-full bg-white ]
 						"
 					>
 						<div
@@ -294,8 +293,8 @@ get_header();
 						</div>
 						<div
 							class="
-								[ absolute top-0 left-0 w-full h-full bg-gradient-to-b from-black to-transparent z-10 ]
-								[ md:bg-gradient-to-r ]
+								[ absolute top-0 left-0 w-full max-h-[620px] h-full bg-gradient-to-b from-black to-transparent z-10 ]
+								[ md:max-h-full md:bg-gradient-to-r ]
 							"
 						>
 						</div>
@@ -309,7 +308,7 @@ get_header();
 						>
 							<div
 								class="
-									[ grid ]
+									[ grid grid-cols-1 gap-32 ]
 									[ md:grid-cols-2 md:gap-8 ]
 									[ lg:grid-cols-5 lg:gap-16 ]
 									[ xl:gap-32 ]

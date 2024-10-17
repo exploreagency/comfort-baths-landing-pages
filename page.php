@@ -451,8 +451,7 @@ get_header();
 								?>
 								<div
 									class="
-										[ hidden relative w-full ]
-										[ md:block ]
+										[ relative w-full ]
 										[ lg:col-span-2 ]
 									"
 								>
@@ -554,7 +553,7 @@ get_header();
 							</div>
 						</div>
 					</div>
-					<div
+					<!--<div
 						class="
 							[ my-4 ]
 							[ md:hidden ]
@@ -645,7 +644,7 @@ get_header();
 								?>
 							</div>
 						</div>
-					</div>
+					</div>-->
 				</section>
 
 			<!--

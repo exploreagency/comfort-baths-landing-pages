@@ -308,7 +308,7 @@ get_header();
 						>
 							<div
 								class="
-									[ grid grid-cols-1 gap-32 ]
+									[ grid grid-cols-1 gap-48 ]
 									[ md:grid-cols-2 md:gap-8 ]
 									[ lg:grid-cols-5 lg:gap-16 ]
 									[ xl:gap-32 ]

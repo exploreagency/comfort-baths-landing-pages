@@ -1312,7 +1312,8 @@ get_header();
 														>
 															<div
 																class="
-																	[ flex flex-row justify-between items-center w-full ]
+																	[ flex flex-col justify-start items-start space-y-4 w-full ]
+																	[ md:flex-row md:justify-between md:items-center md:space-y-0 ]
 																"
 															>
 																<svg width="137" height="22" viewBox="0 0 137 22" fill="none" xmlns="http://www.w3.org/2000/svg">

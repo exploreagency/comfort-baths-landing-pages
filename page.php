@@ -535,10 +535,7 @@ get_header();
 										endif;
 										?>
 									</div>
-								</div>
-								<?php
-								else :
-								?>
+								</div>-->
 								<div
 									class="
 										[ hidden relative w-full ]
@@ -546,7 +543,7 @@ get_header();
 										[ lg:col-span-2 ]
 									"
 								>
-								</div>-->
+								</div>
 								<?php
 								endif;
 								?>

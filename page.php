@@ -561,7 +561,7 @@ get_header();
 						<div
 							id="<?php echo $form_id; ?>"
 							class="
-								[ flex flex-col justify-start items-center space-y-4 w-full rounded-lg px-4 py-8 shadow-lg ]
+								[ flex flex-col justify-start items-center space-y-4 w-full bg-white rounded-lg px-4 py-8 shadow-lg ]
 							"
 						>
 							<h2

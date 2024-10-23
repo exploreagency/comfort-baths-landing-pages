@@ -184,7 +184,24 @@ if ( defined( 'JETPACK__VERSION' ) ) {
 	require get_template_directory() . '/inc/jetpack.php';
 }
 
+////////////////////
+//                //
+// CUSTOM FILTERS //
+//                //
+////////////////////
+
 /**
  * Remove <p> and <br/> from Contact Form 7
  */
 add_filter('wpcf7_autop_or_not', '__return_false');
+
+/**
+ * Transform acceptance field data to true/false.
+ */
+function ctz_transform_acceptance_data( $data ) {
+	$data['request-appointment'] = empty( $data['request-appointment'] ) ? 'false' : 'true';
+	$data['financing'] = empty( $data['financing'] ) ? 'false' : 'true';
+
+	return $data;
+}
+add_filter( 'ctz_get_data_from_contact_form', 'ctz_transform_acceptance_data' );

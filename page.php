@@ -1140,7 +1140,7 @@ get_header();
 							>
 								<h2
 									class="
-										[ text-lg text-secondary font-bold text-center ]
+										[ text-lg text-white font-bold text-center ]
 										[ md:text-xl ]
 										[ xl:text-2xl ]
 									"
@@ -1150,13 +1150,13 @@ get_header();
 								<?php
 								if ( $description ) :
 								?>
-								<p
-									class="
-										[ text-secondary text-center ]
-									"
-								>
-									<?php echo $description; ?>
-								</p>
+									<p
+										class="
+											[ text-white text-center ]
+										"
+									>
+										<?php echo $description; ?>
+									</p>
 								<?php
 								endif;
 								?>

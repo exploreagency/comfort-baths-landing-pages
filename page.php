@@ -1004,6 +1004,8 @@ get_header();
 			-->
 			<?php
 			elseif ( get_row_layout() == 'benefits_grid' ) :
+				$heading = get_sub_field( 'section_heading' );
+				$description = get_sub_field( 'section_description' );
 				$benefits_list = get_sub_field( 'benefits_list' );
 			?>
 				<section
@@ -1020,53 +1022,87 @@ get_header();
 					>
 						<div
 							class="
-								[ grid grid-cols-2 gap-4 w-full ]
-								[ md:grid-cols-3 ]
-								[ xl:grid-cols-6 ]
+								[ flex flex-col justify-center items-center space-y-8 w-full ]
 							"
 						>
 							<?php
-							foreach ( $benefits_list as $benefit ) :
-								$icon = $benefit['icon'];
-								$heading = $benefit['heading'];
-								$description = $benefit['description'];
+							if ( $heading ) :
 							?>
-								<div
+								<h2
 									class="
-										[ flex flex-col justify-start items-center space-y-2 ]
+										[ text-lg text-secondary text-center font-bold ]
+										[ md:text-xl ]
+										[ xl:text-2xl ]
 									"
 								>
+									<?php echo $heading; ?>
+								</h2>
+							<?php
+							endif;
+							?>
+							<?php
+							if ( $description ) :
+							?>
+								<p
+									class="
+										[ text-secondary text-center ]
+									"
+								>
+									<?php echo $description; ?>
+								</p>
+							<?php
+							endif;
+							?>
+							<div
+								class="
+									[ grid grid-cols-2 gap-4 w-full ]
+									[ md:grid-cols-3 ]
+									[ xl:grid-cols-6 ]
+								"
+							>
+								<?php
+								foreach ( $benefits_list as $benefit ) :
+									$icon = $benefit['icon'];
+									$heading = $benefit['heading'];
+									$description = $benefit['description'];
+								?>
 									<div
 										class="
-											[ flex justify-center items-center w-32 h-32 border border-primary rounded-full ]
+											[ flex flex-col justify-start items-center space-y-2 ]
 										"
 									>
-										<img
-											src="<?php echo esc_url( $icon['url'] ); ?>"
-											alt="<?php echo esc_attr( $icon['alt'] ); ?>"
+										<div
 											class="
-												[ max-w-16 w-full max-h-12 h-full object-contain ]
+												[ flex justify-center items-center w-32 h-32 border border-primary rounded-full ]
 											"
-										/>
+										>
+											<img
+												src="<?php echo esc_url( $icon['url'] ); ?>"
+												alt="<?php echo esc_attr( $icon['alt'] ); ?>"
+												class="
+													[ max-w-16 w-full max-h-12 h-full object-contain ]
+												"
+											/>
+										</div>
+										<h6
+											class="
+												[ text-secondary text-center font-bold uppercase ]
+											"
+										>
+											<?php echo $heading; ?>
+										</h6>
+										<p
+											class="
+												[ text-secondary text-center ]
+											"
+										>
+											<?php echo $description; ?>
+										</p>
 									</div>
-									<h6
-										class="
-											[ text-secondary text-center font-bold uppercase ]
-										"
-									>
-										<?php echo $heading; ?>
-									</h6>
-									<p
-										class="
-											[ text-secondary text-center ]
-										"
-									>
-										<?php echo $description; ?>
-									</p>
-								</div>
-							<?php
-							endforeach;
-							?>
+								<?php
+								endforeach;
+								?>
+							</div>
 						</div>
 					</div>
 				</section>
@@ -1082,9 +1118,51 @@ get_header();
 			?>
 				<section
 					class="
-						[ w-full bg-gray ]
+						[ w-full ]
 					"
 				>
+					<div
+						class="
+							[ w-full bg-secondary py-8 ]
+							[ lg:py-12 ]
+							[ xl:py-16 ]
+						"
+					>
+						<div
+							class="
+								[ container mx-auto px-4 ]
+							"
+						>
+							<div
+								class="
+									[ flex flex-col justify-center items-center space-y-8 w-full ]
+								"
+							>
+								<h2
+									class="
+										[ text-lg text-secondary font-bold text-center ]
+										[ md:text-xl ]
+										[ xl:text-2xl ]
+									"
+								>
+									<?php echo $heading; ?>
+								</h2>
+								<?php
+								if ( $description ) :
+								?>
+								<p
+									class="
+										[ text-secondary text-center ]
+									"
+								>
+									<?php echo $description; ?>
+								</p>
+								<?php
+								endif;
+								?>
+							</div>
+						</div>
+					</div>
 					<div
 						class="
 							[ container mx-auto px-4 py-16 ]
@@ -1097,28 +1175,6 @@ get_header();
 								[ flex flex-col justify-center items-center space-y-8 w-full ]
 							"
 						>
-							<h2
-								class="
-									[ text-lg text-secondary font-bold text-center ]
-									[ md:text-xl ]
-									[ xl:text-2xl ]
-								"
-							>
-								<?php echo $heading; ?>
-							</h2>
-							<?php
-							if ( $description ) :
-							?>
-							<p
-								class="
-									[ text-secondary text-center ]
-								"
-							>
-								<?php echo $description; ?>
-							</p>
-							<?php
-							endif;
-							?>
 							<div
 								class="
 									[ testimonials ]

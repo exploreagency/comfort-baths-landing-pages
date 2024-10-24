@@ -83,7 +83,6 @@ get_header();
 	$header_logo = get_field( 'header_logo', 'options' );
 	$estimate_link = get_field( 'estimate_link', 'options' );
 	$phone_number = get_field( 'phone_number', 'options' );
-	$service_link = get_field( 'service_link', 'options' );
 	?>
 	<header
 		class="
@@ -168,33 +167,6 @@ get_header();
 					<?php
 					endif;
 					?>
-					<?php
-					if ( $service_link ) :
-						$url = $service_link['url'];
-						$label = $service_link['title'];
-						$target = $service_link['target'] ? $service_link['target'] : '_self';
-					?>
-					<a
-						href="<?php echo esc_url( $url ); ?>"
-						target="<?php echo esc_attr( $target ); ?>"
-						<?php
-						if ( esc_attr( $target ) == '_blank' ) :
-						?>
-						rel="noopener noreferrer"
-						<?php
-						endif;
-						?>
-						class="
-							[ group px-6 py-4 border border-secondary rounded-lg bg-secondary text-sm text-white uppercase font-bold transition-all ]
-							[ md:text-base ]
-							[ hover:bg-primary hover:border-primary hover:text-white ]
-						"
-					>
-						<?php echo esc_html( $label ); ?>
-					</a>
-					<?php
-					endif;
-					?>
 				</div>
 				<?php
 				if ( $phone_number ) :
@@ -245,7 +217,6 @@ get_header();
 				$heading = get_sub_field( 'page_heading' );
 				$description = get_sub_field( 'description' );
 				$estimate_link = get_sub_field( 'estimate_link' );
-				$service_link = get_sub_field( 'service_link' );
 				$company_stats_list = get_sub_field( 'company_stats_list' );
 
 				$bg_image = get_sub_field( 'background_image' );
@@ -363,33 +334,6 @@ get_header();
 												?>
 												class="
 													[ group block w-full px-6 py-4 border border-primary rounded-lg bg-primary text-sm text-white text-center uppercase font-bold transition-all ]
-													[ md:text-base ]
-													[ hover:bg-secondary hover:border-secondary ]
-												"
-											>
-												<?php echo esc_html( $label ); ?>
-											</a>
-										<?php
-										endif;
-										?>
-										<?php
-										if ( $service_link ) :
-											$url = $service_link['url'];
-											$label = $service_link['title'];
-											$target = $service_link['target'] ? $service_link['target'] : '_self';
-										?>
-											<a
-												href="<?php echo esc_url( $url ); ?>"
-												target="<?php echo esc_attr( $target ); ?>"
-												<?php
-												if ( esc_attr( $target ) == '_blank' ) :
-												?>
-												rel="noopener noreferrer"
-												<?php
-												endif;
-												?>
-												class="
-													[ group block w-full px-6 py-4 border border-white rounded-lg bg-transparent text-sm text-white text-center uppercase font-bold transition-all ]
 													[ md:text-base ]
 													[ hover:bg-secondary hover:border-secondary ]
 												"

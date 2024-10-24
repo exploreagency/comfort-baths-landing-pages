@@ -1165,9 +1165,9 @@ get_header();
 					</div>
 					<div
 						class="
-							[ container mx-auto px-4 py-16 ]
-							[ lg:py-24 ]
-							[ xl:py-32 ]
+							[ container mx-auto px-4 py-8 ]
+							[ lg:py-12 ]
+							[ xl:py-16 ]
 						"
 					>
 						<div

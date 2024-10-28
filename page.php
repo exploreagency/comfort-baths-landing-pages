@@ -1058,7 +1058,7 @@ get_header();
 										>
 											<div
 												class="
-													[ flex justify-center items-center w-32 h-32 border border-secondary rounded-full ]
+													[ flex justify-center items-center w-32 h-32 border border-white rounded-full ]
 												"
 											>
 												<img

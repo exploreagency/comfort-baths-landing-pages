@@ -215,8 +215,8 @@ html {
 
   .image-wrapper {
     max-width: 500px;
-    max-height: 90vh;
-    aspect-ratio: 1/2;
+    max-height: 667px;
+    aspect-ratio: 3/4;
   }
   
   .slider-image {

@@ -209,7 +209,7 @@ html {
     place-content: center;
     position: relative;
     overflow: hidden;
-    border-radius: 1rem;
+    @apply rounded-md;
     --position: 50%;
   }
 

@@ -507,9 +507,8 @@ get_header();
 			?>
 				<section
 					class="
-						[ w-full my-16 ]
-						[ lg:my-24 ]
-						[ xl:my-32 ]
+						[ w-full py-8 ]
+						[ lg:py-16 ]
 					"
 				>
 					<div
@@ -650,9 +649,8 @@ get_header();
 			?>
 				<section
 					class="
-						[ w-full my-16 ]
-						[ lg:my-24 ]
-						[ xl:my-32 ]
+						[ w-full py-8 ]
+						[ lg:py-16 ]
 					"
 				>
 					<div
@@ -679,12 +677,13 @@ get_header();
 			?>
 				<section
 					class="
-						[ w-full bg-secondary ]
+						[ w-full bg-secondary py-8 ]
+						[ lg:py-16 ]
 					"
 				>
 					<div
 						class="
-							[ container mx-auto px-4 py-16 ]
+							[ container mx-auto px-4 ]
 						"
 					>
 						<div
@@ -725,9 +724,8 @@ get_header();
 			?>
 				<section
 					class="
-						[ w-full my-16 ]
-						[ lg:my-24 ]
-						[ xl:my-32 ]
+						[ w-full py-8 ]
+						[ lg:py-16 ]
 					"
 				>
 					<div
@@ -828,9 +826,8 @@ get_header();
 			?>
 				<section
 					class="
-						[ w-full my-16 ]
-						[ lg:my-24 ]
-						[ xl:my-32 ]
+						[ w-full py-8 ]
+						[ lg:py-16 ]
 					"
 				>
 					<div
@@ -923,9 +920,8 @@ get_header();
 			?>
 				<section
 					class="
-						[ w-full my-16 ]
-						[ lg:my-24 ]
-						[ xl:my-32 ]
+						[ w-full py-8 ]
+						[ lg:py-16 ]
 					"
 				>
 					<div
@@ -1010,9 +1006,8 @@ get_header();
 			?>
 				<section
 					class="
-						[ w-full my-16 ]
-						[ lg:my-24 ]
-						[ xl:my-32 ]
+						[ w-full py-8 ]
+						[ lg:py-16 ]
 					"
 				>
 					<div
@@ -1124,8 +1119,7 @@ get_header();
 					<div
 						class="
 							[ w-full bg-secondary py-8 ]
-							[ lg:py-12 ]
-							[ xl:py-16 ]
+							[ lg:py-16 ]
 						"
 					>
 						<div
@@ -1167,7 +1161,6 @@ get_header();
 						class="
 							[ container mx-auto px-4 py-8 ]
 							[ lg:py-12 ]
-							[ xl:py-16 ]
 						"
 					>
 						<div
@@ -1334,9 +1327,8 @@ get_header();
 			?>
 				<section
 					class="
-						[ w-full my-16 ]
-						[ lg:my-24 ]
-						[ xl:my-32 ]
+						[ w-full py-8 ]
+						[ lg:py-16 ]
 					"
 				>
 					<div
@@ -1407,14 +1399,13 @@ get_header();
 			?>
 				<section
 					class="
-						[ w-full bg-gray ]
+						[ w-full bg-gray py-8 ]
+						[ lg:py-16 ]
 					"
 				>
 					<div
 						class="
-							[ container mx-auto px-4 py-16 ]
-							[ lg:py-24 ]
-							[ xl:py-32 ]
+							[ container mx-auto px-4 ]
 						"
 					>
 						<div
@@ -1515,9 +1506,8 @@ get_header();
 			?>
 				<section
 					class="
-						[ w-full my-16 ]
-						[ lg:my-24 ]
-						[ xl:my-32 ]
+						[ w-full py-8 ]
+						[ lg:py-16 ]
 					"
 				>
 					<div
@@ -1667,9 +1657,8 @@ get_header();
 			?>
 				<section
 					class="
-						[ w-full my-16 ]
-						[ lg:my-24 ]
-						[ xl:my-32 ]
+						[ w-full py-8 ]
+						[ lg:py-16 ]
 					"
 				>
 					<div
@@ -1742,14 +1731,13 @@ get_header();
 			?>
 				<section
 					class="
-						[ w-full bg-secondary ]
+						[ w-full bg-secondary py-8 ]
+						[ lg:py-16 ]
 					"
 				>
 					<div
 						class="
-							[ container mx-auto px-4 py-16 ]
-							[ lg:py-24 ]
-							[ xl:py-32 ]
+							[ container mx-auto px-4 ]
 						"
 					>
 						<div

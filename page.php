@@ -996,6 +996,138 @@ get_header();
 				</section>
 
 			<!--
+				Process Grid with Image Slider
+			-->
+			<?php
+			elseif ( get_row_layout() == 'process_grid_with_image_slider' ) :
+				$heading = get_sub_field( 'section_heading' );
+				$link = get_sub_field( 'section_link' );
+				$processes_list = get_sub_field( 'processes_list' );
+				$before_image = get_sub_field( 'before_image' );
+				$after_image = get_sub_field( 'after_image' );
+			?>
+				<section
+					class="
+						[ w-full bg-primary py-8 ]
+						[ lg:py-16 ]
+					"
+				>
+					<div
+						class="
+							[ container mx-auto px-4 ]
+						"
+					>
+						<div
+							class="
+								[ grid grid-cols-1 gap-8 w-full ]
+								[ lg:grid-cols-4 ]
+							"
+						>
+							<div
+								class="
+									[ flex flex-col justify-center items-center space-y-8 w-full ]
+									[ lg:col-span-3 ]
+								"
+							>
+								<h2
+									class="
+										[ text-lg text-white text-center font-bold ]
+										[ md:text-xl ]
+										[ xl:text-2xl ]
+									"
+								>
+									<?php echo $heading; ?>
+								</h2>
+								<div
+									class="
+										[ grid grid-cols-1 gap-6 w-full ]
+										[ md:grid-cols-3 ]
+									"
+								>
+									<?php
+									foreach ( $processes_list as $process ) :
+										$icon = $process['icon'];
+										$step = $process['step_number'];
+										$heading = $process['heading'];
+										$description = $process['description'];
+									?>
+										<div
+											class="
+												[ flex flex-col justify-start items-center spacey-6 w-full ]
+											"
+										>
+											<div
+												class="
+													[ flex justify-center items-center w-32 h-32 border border-secondary rounded-full ]
+												"
+											>
+												<img
+													src="<?php echo esc_url( $icon['url'] ); ?>"
+													alt="<?php echo esc_attr( $icon['alt'] ); ?>"
+													class="
+														[ max-w-16 w-full max-h-12 h-full object-contain ]
+													"
+												/>
+											</div>
+											<p
+												class="
+													[ text-white text-center font-bold ]
+												"
+											>
+												<?php echo $step; ?>
+											</p>
+											<h3
+												class="
+													[ text-white text-center font-bold ]
+													[ md:text-md ]
+												"
+											>
+												<?php echo $heading; ?>
+											</h3>
+											<p
+												class="
+													[ text-white text-center ]
+												"
+											>
+												<?php echo $description; ?>
+											</p>
+										</div>
+									<?php
+									endforeach;
+									?>
+								</div>
+								<?php
+								if ( $link ) :
+									$url = $link['url'];
+									$label = $link['title'];
+									$target = $link['target'] ? $link['target'] : '_self';
+								?>
+									<a
+										href="<?php echo esc_url( $url ); ?>"
+										target="<?php echo esc_attr( $target ); ?>"
+										<?php
+										if ( esc_attr( $target ) == '_blank' ) :
+										?>
+										rel="noopener noreferrer"
+										<?php
+										endif;
+										?>
+										class="
+											[  ]
+										"
+									>
+										<?php echo esc_html( $label ); ?>
+									</a>
+								<?php
+								endif;
+								?>
+							</div>
+							<div></div>
+						</div>
+					</div>
+				</section>
+
+			<!--
 				Benefits Grid
 			-->
 			<?php
@@ -1487,160 +1619,6 @@ get_header();
 								<?php
 								endforeach;
 								?>
-							</div>
-						</div>
-					</div>
-				</section>
-
-			<!--
-				Services Accordion
-			-->
-			<?php
-			elseif ( get_row_layout() == 'services_accordion' ) :
-				$heading = get_sub_field( 'section_heading' );
-				$description = get_sub_field( 'section_description' );
-				$image = get_sub_field( 'section_image' );
-				$services_list = get_sub_field( 'services_list' );
-
-				$tab = 0;
-			?>
-				<section
-					class="
-						[ w-full py-8 ]
-						[ lg:py-16 ]
-					"
-				>
-					<div
-						class="
-							[ container mx-auto px-4 ]
-						"
-					>
-						<div
-							class="
-								[ flex flex-col justify-center items-center space-y-8 w-full ]
-							"
-						>
-							<?php
-							if ( $heading ) :
-							?>
-							<h2
-								class="
-									[ text-lg text-secondary font-bold text-center ]
-									[ md:text-xl ]
-									[ xl:text-2xl ]
-								"
-							>
-								<?php echo $heading; ?>
-							</h2>
-							<?php
-							endif;
-							?>
-							<?php
-							if ( $description ) :
-							?>
-							<p
-								class="
-									[ text-secondary text-center ]
-								"
-							>
-								<?php echo $description; ?>
-							</p>
-							<?php
-							endif;
-							?>
-							<div
-								class="
-									[ grid grid-cols-1 w-full ]
-									[ md:grid-cols-2 md:gap-4 ]
-									[ lg:gap-8 ]
-								"
-							>
-								<div
-									class="
-										[ flex flex-col justify-center items-start w-full divide-y-2 divide-gray ]
-									"
-								>
-									<?php
-									foreach ( $services_list as $service ) :
-										$heading = $service['heading'];
-										$content = $service['content'];
-
-										$tab++;
-									?>
-										<div
-											x-data="servicesAccordion( <?php echo $tab; ?> )"
-											x-ref="tab"
-											class="
-												[ group w-full ]
-											"
-										>
-											<div
-												@click="handleClick()"
-												class="
-													[ flex flex-row justify-start items-center space-x-4 w-full py-6 cursor-pointer transition-all ]
-													[ lg:justify-between lg:space-x-0 ]
-													[ hover:opacity-60 ]
-												"
-											>
-												<p
-													class="
-														[ text-base text-secondary font-bold ]
-													"
-												>
-													<?php echo $heading; ?>
-												</p>
-												<div
-													class="
-														[ flex justify-center items-center min-w-8 w-8 min-h-8 h-8 text-lg text-secondary leading-none ]
-													"
-												>
-													<span
-														x-ref="tab"
-														:style="handleTabToggle()"
-														class="
-															[ block transition-all text-secondary ]
-														"
-													>
-														<svg xmlns="http://www.w3.org/2000/svg" width="12" height="7" viewBox="0 0 12 7" fill="none">
-															<path d="M1 1L6 6L11 1" stroke="currentColor" stroke-width="1.2"/>
-														</svg>
-													</span>
-												</div>
-											</div>
-											<div
-												x-ref="tab"
-												:style="handleToggle()"
-												class="
-													[ overflow-hidden max-h-0 transition-all ]
-												"
-											>
-												<div
-													class="
-														[ service-content ]
-														[ flex flex-col justify-start items-start space-y-6 w-full py-6 text-secondary ]
-													"
-												>
-													<?php echo $content; ?>
-												</div>
-											</div>
-										</div>
-									<?php
-									endforeach;
-									?>
-								</div>
-								<div
-									class="
-										[ flex justify-center items-center w-full ]
-									"
-								>
-									<img
-										src="<?php echo esc_url( $image['url'] ); ?>"
-										alt="<?php echo esc_attr( $image['alt'] ); ?>"
-										class="
-											[ w-full h-auto object-contain ]
-										"
-									/>
-								</div>
 							</div>
 						</div>
 					</div>

@@ -1126,11 +1126,53 @@ get_header();
 							</div>
 							<div
 								class="
-									[ w-full ]
+									[ wrapper ]
 									[ lg:col-span-2 ]
 								"
 							>
-								
+								<div
+									class="
+										[ before ]
+									"
+								>
+									<img
+										src="<?php echo esc_url( $before_image['url'] ); ?>"
+										alt="<?php echo esc_attr( $before_image['alt'] ); ?>"
+										class="
+											[ w-full h-full object-contain ]
+										"
+									/>
+								</div>
+								<div
+									class="
+										[ after ]
+									"
+								>
+									<img
+										src="<?php echo esc_url( $after_image['url'] ); ?>"
+										alt="<?php echo esc_attr( $after_image['alt'] ); ?>"
+										class="
+											[ w-full h-full object-contain ]
+										"
+									/>
+								</div>
+								<div
+									class="
+										[ scroller ]
+									"
+								>
+									<svg
+										class="
+											[ scroller__thumb ]
+										"
+										xmlns="http://www.w3.org/2000/svg"
+										width="100"
+										height="100"
+										viewBox="0 0 100 100"
+									>
+										<polygon points="0 50 37 68 37 32 0 50" style="fill:#fff"/><polygon points="100 50 64 32 64 68 100 50" style="fill:#fff"/>
+									</svg>
+								</div>
 							</div>
 						</div>
 					</div>

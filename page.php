@@ -508,7 +508,7 @@ get_header();
 				<section
 					class="
 						[ w-full py-8 ]
-						[ lg:py-16 ]
+						[ md:py-32 ]
 					"
 				>
 					<div

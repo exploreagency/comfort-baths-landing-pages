@@ -1113,7 +1113,9 @@ get_header();
 										endif;
 										?>
 										class="
-											[  ]
+											[ group px-6 py-4 border border-primary rounded-lg bg-secondary text-sm text-white uppercase font-bold transition-all ]
+											[ md:text-base ]
+											[ hover:opacity-60 ]
 										"
 									>
 										<?php echo esc_html( $label ); ?>

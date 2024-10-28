@@ -1020,7 +1020,7 @@ get_header();
 						<div
 							class="
 								[ grid grid-cols-1 gap-8 w-full ]
-								[ lg:grid-cols-4 ]
+								[ lg:grid-cols-5 ]
 							"
 						>
 							<div
@@ -1124,7 +1124,14 @@ get_header();
 								endif;
 								?>
 							</div>
-							<div></div>
+							<div
+								class="
+									[ w-full ]
+									[ lg:col-span-2 ]
+								"
+							>
+								
+							</div>
 						</div>
 					</div>
 				</section>

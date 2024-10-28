@@ -12,49 +12,86 @@ get_header();
 
 	<main id="primary" class="site-main">
 
-		<section class="error-404 not-found">
-			<header class="page-header">
-				<h1 class="page-title"><?php esc_html_e( 'Oops! That page can&rsquo;t be found.', 'comfort-baths-lps' ); ?></h1>
-			</header><!-- .page-header -->
+	<section
+		class="
+			[ relative w-full ]
+		"
+	>
+		<div
+			class="
+				[ relative w-full bg-secondary ]
+			"
+		>
+			<div
+				class="
+					[ absolute top-0 left-0 w-full max-h-[620px] h-full overflow-hidden z-0 ]
+					[ md:max-h-full ]
+				"
+			>
+			</div>
+			<div
+				class="
+					[ absolute top-0 left-0 w-full max-h-[620px] h-full bg-gradient-to-b from-black to-transparent z-10 ]
+					[ md:max-h-full md:bg-gradient-to-r ]
+				"
+			>
+			</div>
+			<div
+				class="
+					[ relative container mx-auto px-4 py-12 z-20 ]
+					[ md:py-24 ]
+					[ lg:py-30 ]
+					[ xl:py-36 ]
+				"
+			>
+				<div
+					class="
+						[ grid grid-cols-1 gap-48 ]
+						[ md:grid-cols-2 md:gap-8 ]
+						[ lg:grid-cols-5 lg:gap-16 ]
+						[ xl:gap-32 ]
+					"
+				>
+					<div
+						class="
+							[ flex flex-col justify-start items-center space-y-4 ]
+							[ md:items-start md:space-y-8 ]
+							[ lg:col-span-3 ]
+						"
+					>
+						<h1
+							class="
+								[ text-xl text-white text-center font-bold uppercase ]
+								[ md:text-2xl md:text-left ]
+								[ xl:text-4xl ]
+							"
+						>
+							Error 404: Page Not Found
+						</h1>
+						<p
+							class="
+								[ text-base text-white text-center ]
+								[ md:text-md md:text-left ]
+								[ xl:text-lg ]
+							"
+						>
+							Looks like the page that you were looking for doesn't exist.
+						</p>
+					</div>
+					<div
+						class="
+							[ hidden relative w-full ]
+							[ md:block ]
+							[ lg:col-span-2 ]
+						"
+					>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
 
-			<div class="page-content">
-				<p><?php esc_html_e( 'It looks like nothing was found at this location. Maybe try one of the links below or a search?', 'comfort-baths-lps' ); ?></p>
-
-					<?php
-					get_search_form();
-
-					the_widget( 'WP_Widget_Recent_Posts' );
-					?>
-
-					<div class="widget widget_categories">
-						<h2 class="widget-title"><?php esc_html_e( 'Most Used Categories', 'comfort-baths-lps' ); ?></h2>
-						<ul>
-							<?php
-							wp_list_categories(
-								array(
-									'orderby'    => 'count',
-									'order'      => 'DESC',
-									'show_count' => 1,
-									'title_li'   => '',
-									'number'     => 10,
-								)
-							);
-							?>
-						</ul>
-					</div><!-- .widget -->
-
-					<?php
-					/* translators: %1$s: smiley */
-					$comfort_baths_lps_archive_content = '<p>' . sprintf( esc_html__( 'Try looking in the monthly archives. %1$s', 'comfort-baths-lps' ), convert_smilies( ':)' ) ) . '</p>';
-					the_widget( 'WP_Widget_Archives', 'dropdown=1', "after_title=</h2>$comfort_baths_lps_archive_content" );
-
-					the_widget( 'WP_Widget_Tag_Cloud' );
-					?>
-
-			</div><!-- .page-content -->
-		</section><!-- .error-404 -->
-
-	</main><!-- #main -->
+	</main>
 
 <?php
 get_footer();

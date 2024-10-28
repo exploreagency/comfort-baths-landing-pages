@@ -1053,7 +1053,7 @@ get_header();
 									?>
 										<div
 											class="
-												[ flex flex-col justify-start items-center space-y-6 w-full ]
+												[ flex flex-col justify-start items-center space-y-4 w-full ]
 											"
 										>
 											<div

@@ -196,6 +196,28 @@ if ( defined( 'JETPACK__VERSION' ) ) {
 add_filter('wpcf7_autop_or_not', '__return_false');
 
 /**
+ * Custom Zipcode validation.
+ */
+function custom_postcode_validation_filter( $result, $tag ) {
+	$name = $tag->name;
+
+	if ( $name == 'zipcode' ) {
+			$zipcode = $_POST['zipcode'];
+
+			if ( $zipcode != '' ) {
+					if ( !preg_match( '/^\d{5}(?:[-\s]\d{4})?$/', $zipcode ) ) {
+							$result->invalidate( $tag, "Please enter a valid ZIP code." );
+					}
+			}
+	}
+
+	return $result;
+}   
+
+add_filter( 'wpcf7_validate_text*', 'custom_postcode_validation_filter', 10, 2 );
+add_filter( 'wpcf7_validate_text', 'custom_postcode_validation_filter', 10, 2 );
+
+/**
  * Transform acceptance field data to true/false.
  */
 function ctz_transform_acceptance_data( $data ) {

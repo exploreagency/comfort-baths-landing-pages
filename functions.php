@@ -178,6 +178,11 @@ require get_template_directory() . '/inc/template-functions.php';
 require get_template_directory() . '/inc/customizer.php';
 
 /**
+ * Lead tracking fields for Contact Form 7.
+ */
+require get_template_directory() . '/inc/integrations/tracking.php';
+
+/**
  * Load Jetpack compatibility file.
  */
 if ( defined( 'JETPACK__VERSION' ) ) {

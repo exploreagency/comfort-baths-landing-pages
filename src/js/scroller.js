@@ -1,8 +1,11 @@
-const wrapper = document.querySelector( '.wrapper' );
-const slider = document.querySelector( '.slider' );
+document.querySelectorAll( '.wrapper' ).forEach( ( wrapper ) => {
+  const slider = wrapper.querySelector( '.slider' );
 
-if ( wrapper !== null && slider !== null ) {
+  if ( slider === null ) {
+    return;
+  }
+
   slider.addEventListener( 'input', ( e ) => {
     wrapper.style.setProperty( '--position', `${ e.target.value }%` );
   });
-}
+});

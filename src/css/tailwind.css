@@ -204,18 +204,20 @@ html {
     padding: 1rem 1.5rem !important;
   }
 
+  /* Sized to the photo so the absolutely positioned before image, range input, line and button line up with it */
   .wrapper {
-    display: grid;
-    place-content: center;
     position: relative;
     overflow: hidden;
+    width: 100%;
+    max-width: 500px;
+    justify-self: center;
+    align-self: center;
     @apply rounded-md;
     --position: 50%;
   }
 
   .image-wrapper {
-    max-width: 500px;
-    max-height: 667px;
+    width: 100%;
     aspect-ratio: 3/4;
   }
   

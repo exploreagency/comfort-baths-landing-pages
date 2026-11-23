@@ -183,6 +183,11 @@ require get_template_directory() . '/inc/customizer.php';
 require get_template_directory() . '/inc/integrations/tracking.php';
 
 /**
+ * Dynamic content keywords such as @year.
+ */
+require get_template_directory() . '/inc/dynamic-keywords.php';
+
+/**
  * Load Jetpack compatibility file.
  */
 if ( defined( 'JETPACK__VERSION' ) ) {
